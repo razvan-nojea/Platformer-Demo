@@ -1,0 +1,10 @@
+D:\C#\mario\bin\Debug\mario.exe.config
+D:\C#\mario\bin\Debug\mario.exe
+D:\C#\mario\bin\Debug\mario.pdb
+D:\C#\mario\obj\Debug\mario.csproj.AssemblyReference.cache
+D:\C#\mario\obj\Debug\mario.Form1.resources
+D:\C#\mario\obj\Debug\mario.Properties.Resources.resources
+D:\C#\mario\obj\Debug\mario.csproj.GenerateResource.cache
+D:\C#\mario\obj\Debug\mario.csproj.CoreCompileInputs.cache
+D:\C#\mario\obj\Debug\mario.exe
+D:\C#\mario\obj\Debug\mario.pdb
